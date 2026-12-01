@@ -1,0 +1,6 @@
+{
+  "name": "HomeShop",
+  "description": "Modern dropshipping and reselling marketplace with time-based deals, smart search, UPI/bank linking, and an Excel/CSV-powered reseller admin portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
